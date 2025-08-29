@@ -1,0 +1,9 @@
+/* App.css */
+.background {
+  background-image: url("/cake.png"); /* Path relative to this CSS file */
+  background-size: cover;   /* Scale to cover the container */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat;
+  height: 100vh;  /* Full viewport height */
+  width: 100%;
+}
